@@ -10,7 +10,9 @@
 
 ## 📥 Pobieranie
 
-**[Kalendarz_Informatyka_2027_A3.pdf](Kalendarz_Informatyka_2027_A3.pdf)**: 12 stron, A3 (297 × 420 mm), wektorowy PDF z osadzonymi fontami.
+### [⬇️ Pobierz PDF (A3, 12 stron)](https://github.com/nyorbee/Kalendarz-Informatyka-2027/releases/latest/download/Kalendarz_Informatyka_2027_A3.pdf)
+
+Wektorowy PDF z osadzonymi fontami, format A3 (297 × 420 mm). Wszystkie wersje znajdziesz w zakładce [Releases](https://github.com/nyorbee/Kalendarz-Informatyka-2027/releases).
 
 ## 🖨️ Drukowanie
 
